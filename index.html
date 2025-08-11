@@ -1,0 +1,20 @@
+<!doctype HTML>
+<html>
+<script src="https://aframe.io/releases/1.0.0/aframe.min.js"></script>
+<script src="https://raw.githack.com/jeromeetienne/AR.js/1.7.5/aframe/build/aframe-ar.js"></script>
+  <body style='margin : 0px; overflow: hidden;'>
+    <a-scene embedded arjs>
+      <a-assets>
+        <a-asset-item id="model" src="https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Models/master/2.0/Duck/glTF-Embedded/Duck.gltf"></a-asset-item>
+<!--         <a-asset-item id="model" src="https://ucc73fe0ce23f20caf75c390b3e5.dl.dropboxusercontent.com/cd/0/inline/Ayj-abA0vvcdTta1uiRvL5JLfXxgLuKPIcuRIay_iQHyA9RgQIZEYNSj3wrLn-wTjU0_RcUeLZPSkQj3pIZNE0dsJXsdXXXFHhGait51DVTku9PUuXgLSkNdbR-i7Ct3Uq0/file#"></a-asset-item> -->
+      </a-assets>
+      <a-marker preset="hiro">
+<!--       <a-marker type="pattern" url="https://uc18c4f3be9b6295916bb9f07d4e.dl.dropboxusercontent.com/cd/0/inline/AyZ2uU4s5DMhzJK-BeYzsOLOUZGTEbPlpc6_BJ8hET7NnDo3SmKY8BJKJ4dOtFY89PEoE6JpPDtM_rHSzvh2UhXQAJ1M4xKViRm9Qkcwmr5tBLxR_Rj2BOnu_fMHbMH5WxY/file#"> -->
+<!--           <a-gltf-model src="#tree" scale="0.5 0.5 0.5"></a-gltf-model> -->
+          <a-entity gltf-model="#model" scale="1.5 1.5 1.5"></a-entity>
+        
+        <a-entity gltf-model="#tree">
+        </a-entity>
+      </a-marker>
+      <a-entity camera></a-entity>
+    </a-scene>
